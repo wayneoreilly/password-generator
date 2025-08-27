@@ -1,15 +1,15 @@
-# 🔑 Password Generator (Python)
+#  Password Generator (Python)
 
 A beginner-friendly yet **secure** command-line password generator written in Python.  
 It uses the `secrets` module for cryptographically strong randomness and lets you control length, character sets, and whether to include ambiguous characters.
 
-## ✨ Features
+##  Features
 - Secure randomness via `secrets` (better than `random` for passwords)
 - Customize length and character sets (lowercase, uppercase, digits, symbols)
 - Excludes ambiguous characters by default (e.g., `O/0`, `l/1`, `|`)
 - Generate multiple passwords at once
 
-## 🚀 Quick Start
+##  Quick Start
 Requires **Python 3.8+**. No external packages.
 
 ```bash
@@ -29,13 +29,13 @@ python password_generator.py --no-symbols
 python password_generator.py --include-ambiguous
 ```
 
-## 🧠 How It Works
+##  How It Works
 - Builds character pools based on selected options
 - Ensures at least **one character from each enabled pool**
 - Fills the rest from the combined pool
 - Shuffles securely so positions are unpredictable
 
-## 📁 Project Structure
+##  Project Structure
 ```
 password-generator/
 ├── password_generator.py
@@ -44,7 +44,7 @@ password-generator/
 └── .gitignore
 ```
 
-## 🧭 Next Steps (Nice-to-Have Upgrades)
+##  Next Steps (Nice-to-Have Upgrades)
 - Add **unit tests** (e.g., `pytest`) to verify length and character composition
 - Add a **strength meter** or entropy estimate
 - Create a **simple GUI** (Tkinter) or a web version (Flask)
